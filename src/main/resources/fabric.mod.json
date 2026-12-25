@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "smp_market",
+  "version": "${version}",
+  "name": "SMP Market — Đại Thương Hội",
+  "description": "Hệ thống Chợ & Hội Quán NPC Trung Cổ (Malakor, Garmond, Margaret, Corvus, Elena) dùng tiền tệ smp_currency, thuế bán 90%, thưởng Huyền thoại ×100 miễn thuế tại Garmond, thu mua 23 loài cá smp_fishing theo lô ×10 tại Corvus và hội thoại RPG tại Elena · Tiếp Tân Hội Quán.",
+  "authors": [
+    "SMP Dev Team"
+  ],
+  "license": "MIT",
+  "icon": "assets/smp_market/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.smp.market.SmpMarketMod"
+    ],
+    "client": [
+      "com.smp.market.client.SmpMarketClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "smp_currency": "*",
+    "smp_fishing": "*"
+  }
+}

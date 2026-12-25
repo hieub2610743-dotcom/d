@@ -1,0 +1,13 @@
+{
+  "itemGroup.smp_market.market_tab": "SMP Market · Thương Hội",
+  "entity.smp_market.malakor_npc": "Malakor · Thương Nhân Quặng",
+  "entity.smp_market.garmond_npc": "Garmond · Đại Thương Nhân Quân Giới",
+  "entity.smp_market.margaret_npc": "Margaret · Lái Buôn Nông Sản",
+  "entity.smp_market.corvus_npc": "Corvus · Lão Ngư Thương Hội",
+  "item.smp_market.malakor_spawn_egg": "Trứng Triệu Hồi: Malakor (Quặng)",
+  "item.smp_market.garmond_spawn_egg": "Trứng Triệu Hồi: Garmond (Quân Giới)",
+  "item.smp_market.margaret_spawn_egg": "Trứng Triệu Hồi: Margaret (Nông Sản)",
+  "item.smp_market.corvus_spawn_egg": "Trứng Triệu Hồi: Corvus (Hải Sản)",
+  "entity.smp_market.elena_npc": "Elena · Tiếp Tân Hội Quán",
+  "item.smp_market.elena_spawn_egg": "Trứng Triệu Hồi: Elena (Tiếp Tân)"
+}

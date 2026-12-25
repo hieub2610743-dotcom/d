@@ -1,0 +1,13 @@
+{
+  "itemGroup.smp_market.market_tab": "SMP Market Guild",
+  "entity.smp_market.malakor_npc": "Malakor · Ore Merchant",
+  "entity.smp_market.garmond_npc": "Garmond · Master Armorer",
+  "entity.smp_market.margaret_npc": "Margaret · Produce Buyer",
+  "entity.smp_market.corvus_npc": "Corvus · Master Fishmonger",
+  "item.smp_market.malakor_spawn_egg": "Spawn Malakor (Ore Merchant)",
+  "item.smp_market.garmond_spawn_egg": "Spawn Garmond (Armorer)",
+  "item.smp_market.margaret_spawn_egg": "Spawn Margaret (Produce Buyer)",
+  "item.smp_market.corvus_spawn_egg": "Spawn Corvus (Fishmonger)",
+  "entity.smp_market.elena_npc": "Elena · Guild Receptionist",
+  "item.smp_market.elena_spawn_egg": "Spawn Elena (Receptionist)"
+}
